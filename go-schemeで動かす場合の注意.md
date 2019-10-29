@@ -12,3 +12,5 @@
 ```
 
 - SICP図形言語でイメージデータが動作しない(描画エンジンがcairoではないため)
+-- ${install-dir}/picture-language/sicp/roger.scm
+-- ${install-dir}/picture-language/sicp/demo.scm
