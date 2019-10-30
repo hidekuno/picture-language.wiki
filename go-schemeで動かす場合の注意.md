@@ -8,6 +8,7 @@
 (load-file "${install-dir}/picture-language/sicp/painter.scm")
 (load-file "${install-dir}/picture-language/sicp/wave.scm")
 (load-file "${install-dir}/picture-language/sicp/fractal.scm")
+(load-file "${install-dir}/picture-language/sicp/demo.scm")
 ```
 - フラクタル図形デモプログラムのロード方法
 ```
