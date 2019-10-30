@@ -5,10 +5,13 @@
 (load-file "${install-dir}/picture-language/sicp/wave.scm")
 (load-file "${install-dir}/picture-language/sicp/fractal.scm")
 ```
-
-- SICP関連プログラムをロードした後で、frameを下記のように作成する
+- フラクタル図形デモプログラムのロード方法
 ```
-(define frame (make-frame (make-vect 0 0) (make-vect 718 0) (make-vect 0 558)))
+(load-file "${install-dir}/picture-language/fractal/tree.scm")
+(load-file "${install-dir}/picture-language/fractal/dragon.scm")
+(load-file "${install-dir}/picture-language/fractal/hilbert.scm")
+(load-file "${install-dir}/picture-language/fractal/koch.scm")
+(load-file "${install-dir}/picture-language/fractal/sierpinski.scm")
 ```
 
 - SICP図形言語でイメージデータが動作しない(描画エンジンがcairoではないため)
