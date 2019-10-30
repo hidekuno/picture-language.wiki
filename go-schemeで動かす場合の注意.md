@@ -1,3 +1,8 @@
+- 準備
+```
+(draw-init)
+
+```
 - SICP関連プログラムのロード方法
 ```
 (load-file "${install-dir}/picture-language/sicp/abstract-data.scm")
