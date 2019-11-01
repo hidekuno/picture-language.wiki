@@ -6,7 +6,7 @@
 ```
 (load-file "${install-dir}/picture-language/sicp/abstract-data.scm")
 (load-file "${install-dir}/picture-language/sicp/painter.scm")
-(load-file "${install-dir}/picture-language/sicp/wave.scm")
+(load-file "${install-dir}/picture-language/sicp/segments.scm")
 (load-file "${install-dir}/picture-language/sicp/fractal.scm")
 (load-file "${install-dir}/picture-language/sicp/demo.scm")
 ```
